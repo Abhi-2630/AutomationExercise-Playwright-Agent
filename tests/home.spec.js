@@ -1,0 +1,43 @@
+import { test, expect } from '../fixtures/testFixture.js';
+
+test.describe('Home and Global Navigation', () => {
+  test('AE-HOME-01 - verify home page and primary navigation', async ({ page, header }) => {
+    await page.goto('/');
+
+    await expect(page).toHaveTitle(/Automation Exercise/);
+    await expect(header.products).toBeVisible();
+    await expect(header.cart).toBeVisible();
+    await expect(header.login).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Category', exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Brands', exact: true })).toBeVisible();
+    await expect(page.getByRole('heading', { name: 'Features Items', exact: true })).toBeVisible();
+  });
+
+  test('AE-HOME-03 - filter products by category and brand', async ({ page, header }) => {
+    await page.goto('/');
+
+    await page.locator('#accordian').getByRole('link', { name: /Women/ }).click();
+    await page.getByRole('link', { name: 'Dress', exact: false }).first().click();
+    await expect(page).toHaveURL(/\/category_products\/1$/);
+
+    await page.getByRole('link', { name: /Polo/ }).first().click();
+    await expect(page).toHaveURL(/\/brand_products\/Polo$/);
+  });
+
+  test('AE-HOME-04 - submit valid subscription email', async ({ page }) => {
+    await page.goto('/');
+    const email = 'subscription_' + Date.now() + '@example.com';
+
+    await page.getByPlaceholder('Your email address').fill(email);
+    await page.getByRole('button', { name: '' }).click();
+    await expect(page.getByText('You have been successfully subscribed!', { exact: false })).toBeVisible();
+  });
+
+  test('AE-HOME-05 - reject malformed subscription email', async ({ page }) => {
+    await page.goto('/');
+
+    await page.getByPlaceholder('Your email address').fill('invalid-email');
+    await page.getByRole('button', { name: '' }).click();
+    await expect(page).toHaveURL(/\/$/);
+  });
+});

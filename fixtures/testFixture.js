@@ -1,0 +1,12 @@
+import { test as base, expect } from '@playwright/test';
+import { HeaderPage } from '../pages/HeaderPage.js';
+import { LoginPage } from '../pages/LoginPage.js';
+import { RegistrationPage } from '../pages/RegistrationPage.js';
+import { ProductsPage } from '../pages/ProductsPage.js';
+import { ProductDetailsPage } from '../pages/ProductDetailsPage.js';
+import { CartPage } from '../pages/CartPage.js';
+import { CheckoutPage } from '../pages/CheckoutPage.js';
+import { PaymentPage } from '../pages/PaymentPage.js';
+import { ContactPage } from '../pages/ContactPage.js';
+export const test = base.extend({ header: async ({ page }, use) => use(new HeaderPage(page)), login: async ({ page }, use) => use(new LoginPage(page)), registration: async ({ page }, use) => use(new RegistrationPage(page)), products: async ({ page }, use) => use(new ProductsPage(page)), productDetails: async ({ page }, use) => use(new ProductDetailsPage(page)), cart: async ({ page }, use) => use(new CartPage(page)), checkout: async ({ page }, use) => use(new CheckoutPage(page)), payment: async ({ page }, use) => use(new PaymentPage(page)), contact: async ({ page }, use) => use(new ContactPage(page)) });
+export { expect };

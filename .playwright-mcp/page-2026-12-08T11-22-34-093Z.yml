@@ -1,0 +1,158 @@
+- generic [active] [ref=f89e1]:
+  - banner [ref=f89e2]:
+    - generic [ref=f89e5]:
+      - link [ref=f89e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f89e9]
+      - list [ref=f89e12]:
+        - listitem [ref=f89e13]:
+          - link " Home" [ref=f89e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f89e15]: 
+            - text: Home
+        - listitem [ref=f89e16]:
+          - link " Products" [ref=f89e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f89e18]: 
+            - text: Products
+        - listitem [ref=f89e19]:
+          - link " Cart" [ref=f89e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f89e21]: 
+            - text: Cart
+        - listitem [ref=f89e22]:
+          - link " Signup / Login" [ref=f89e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f89e24]: 
+            - text: Signup / Login
+        - listitem [ref=f89e25]:
+          - link " Test Cases" [ref=f89e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f89e27]: 
+            - text: Test Cases
+        - listitem [ref=f89e28]:
+          - link " API Testing" [ref=f89e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f89e30]: 
+            - text: API Testing
+        - listitem [ref=f89e31]:
+          - link " Video Tutorials" [ref=f89e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f89e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f89e34]:
+          - link " Contact us" [ref=f89e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f89e36]: 
+            - text: Contact us
+  - generic [ref=f89e39]:
+    - generic [ref=f89e41]:
+      - heading "Category" [level=2] [ref=f89e42]
+      - generic [ref=f89e43]:
+        - heading [level=4] [ref=f89e46]:
+          - link " Women" [ref=f89e47] [cursor=pointer]:
+            - /url: "#Women"
+            - generic [ref=f89e48]: 
+            - text: Women
+        - heading [level=4] [ref=f89e52]:
+          - link " Men" [ref=f89e53] [cursor=pointer]:
+            - /url: "#Men"
+            - generic [ref=f89e54]: 
+            - text: Men
+        - heading [level=4] [ref=f89e58]:
+          - link " Kids" [ref=f89e59] [cursor=pointer]:
+            - /url: "#Kids"
+            - generic [ref=f89e60]: 
+            - text: Kids
+      - generic [ref=f89e62]:
+        - heading "Brands" [level=2] [ref=f89e63]
+        - list [ref=f89e65]:
+          - listitem [ref=f89e66]:
+            - link "(6) Polo" [ref=f89e67] [cursor=pointer]:
+              - /url: /brand_products/Polo
+              - generic [ref=f89e68]: (6)
+              - text: Polo
+          - listitem [ref=f89e69]:
+            - link "(5) H&M" [ref=f89e70] [cursor=pointer]:
+              - /url: /brand_products/H&M
+              - generic [ref=f89e71]: (5)
+              - text: H&M
+          - listitem [ref=f89e72]:
+            - link "(5) Madame" [ref=f89e73] [cursor=pointer]:
+              - /url: /brand_products/Madame
+              - generic [ref=f89e74]: (5)
+              - text: Madame
+          - listitem [ref=f89e75]:
+            - link "(3) Mast & Harbour" [ref=f89e76] [cursor=pointer]:
+              - /url: /brand_products/Mast & Harbour
+              - generic [ref=f89e77]: (3)
+              - text: Mast & Harbour
+          - listitem [ref=f89e78]:
+            - link "(4) Babyhug" [ref=f89e79] [cursor=pointer]:
+              - /url: /brand_products/Babyhug
+              - generic [ref=f89e80]: (4)
+              - text: Babyhug
+          - listitem [ref=f89e81]:
+            - link "(3) Allen Solly Junior" [ref=f89e82] [cursor=pointer]:
+              - /url: /brand_products/Allen Solly Junior
+              - generic [ref=f89e83]: (3)
+              - text: Allen Solly Junior
+          - listitem [ref=f89e84]:
+            - link "(3) Kookie Kids" [ref=f89e85] [cursor=pointer]:
+              - /url: /brand_products/Kookie Kids
+              - generic [ref=f89e86]: (3)
+              - text: Kookie Kids
+          - listitem [ref=f89e87]:
+            - link "(5) Biba" [ref=f89e88] [cursor=pointer]:
+              - /url: /brand_products/Biba
+              - generic [ref=f89e89]: (5)
+              - text: Biba
+    - generic [ref=f89e90]:
+      - generic [ref=f89e91]:
+        - img "ecommerce website products" [ref=f89e94]
+        - generic [ref=f89e96]:
+          - img "ecommerce website products" [ref=f89e97]
+          - heading "Blue Top" [level=2] [ref=f89e98]
+          - paragraph [ref=f89e99]: "Category: Women > Tops"
+          - img "ecommerce website products" [ref=f89e100]
+          - generic [ref=f89e101]:
+            - generic [ref=f89e102]: Rs. 500
+            - generic [ref=f89e103]: "Quantity:"
+            - spinbutton [ref=f89e104]: "1"
+            - button " Add to cart" [ref=f89e105] [cursor=pointer]:
+              - generic [ref=f89e106]: 
+              - text: Add to cart
+          - paragraph [ref=f89e107]:
+            - text: "Availability: In Stock"
+            - link "In Stock Products" [ref=f89e108] [cursor=pointer]
+          - paragraph [ref=f89e112]: "Condition: New"
+          - paragraph [ref=f89e113]: "Brand: Polo"
+      - generic [ref=f89e114]:
+        - list [ref=f89e116]:
+          - listitem [ref=f89e117]:
+            - link "Write Your Review" [ref=f89e118]:
+              - /url: "#reviews"
+        - generic [ref=f89e120]:
+          - generic [ref=f89e121]:
+            - textbox "Your Name" [ref=f89e122]
+            - textbox "Email Address" [ref=f89e123]
+          - textbox "Add Review Here!" [ref=f89e124]
+          - button "Submit" [ref=f89e125] [cursor=pointer]
+  - insertion [ref=f89e127]:
+    - generic [ref=f89e130]:
+      - heading "These are topics related to the article that might interest you" [level=2] [ref=f89e132]: Discover more
+      - link "Software Testing Services" [ref=f89e133] [cursor=pointer]
+      - link "API Testing Tools" [ref=f89e138] [cursor=pointer]
+      - link "Test Case Management" [ref=f89e143] [cursor=pointer]
+  - contentinfo [ref=f89e148]:
+    - generic [ref=f89e153]:
+      - heading "Subscription" [level=2] [ref=f89e154]
+      - generic [ref=f89e155]:
+        - textbox "Your email address" [ref=f89e156]
+        - button "" [ref=f89e157] [cursor=pointer]
+        - paragraph [ref=f89e159]: Get the most recent updates from our site and be updated your self...
+    - paragraph [ref=f89e163]: Copyright © 2021 All rights reserved
+  - text: 
+  - generic:
+    - insertion:
+      - iframe [ref=f89e165]

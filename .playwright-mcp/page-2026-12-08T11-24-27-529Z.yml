@@ -1,0 +1,148 @@
+- generic [active] [ref=f129e1]:
+  - banner [ref=f129e2]:
+    - generic [ref=f129e5]:
+      - link [ref=f129e8] [cursor=pointer]:
+        - /url: /
+        - img "Website for automation practice" [ref=f129e9]
+      - list [ref=f129e12]:
+        - listitem [ref=f129e13]:
+          - link " Home" [ref=f129e14] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f129e15]: 
+            - text: Home
+        - listitem [ref=f129e16]:
+          - link " Products" [ref=f129e17] [cursor=pointer]:
+            - /url: /products
+            - generic [ref=f129e18]: 
+            - text: Products
+        - listitem [ref=f129e19]:
+          - link " Cart" [ref=f129e20] [cursor=pointer]:
+            - /url: /view_cart
+            - generic [ref=f129e21]: 
+            - text: Cart
+        - listitem [ref=f129e22]:
+          - link " Signup / Login" [ref=f129e23] [cursor=pointer]:
+            - /url: /login
+            - generic [ref=f129e24]: 
+            - text: Signup / Login
+        - listitem [ref=f129e25]:
+          - link " Test Cases" [ref=f129e26] [cursor=pointer]:
+            - /url: /test_cases
+            - generic [ref=f129e27]: 
+            - text: Test Cases
+        - listitem [ref=f129e28]:
+          - link " API Testing" [ref=f129e29] [cursor=pointer]:
+            - /url: /api_list
+            - generic [ref=f129e30]: 
+            - text: API Testing
+        - listitem [ref=f129e31]:
+          - link " Video Tutorials" [ref=f129e32] [cursor=pointer]:
+            - /url: https://www.youtube.com/c/AutomationExercise
+            - generic [ref=f129e33]: 
+            - text: Video Tutorials
+        - listitem [ref=f129e34]:
+          - link " Contact us" [ref=f129e35] [cursor=pointer]:
+            - /url: /contact_us
+            - generic [ref=f129e36]: 
+            - text: Contact us
+  - generic [ref=f129e38]:
+    - list [ref=f129e40]:
+      - listitem [ref=f129e41]:
+        - link "Home" [ref=f129e42] [cursor=pointer]:
+          - /url: /
+      - listitem [ref=f129e43]: Checkout
+    - heading "Address Details" [level=2] [ref=f129e45]
+    - generic [ref=f129e47]:
+      - list [ref=f129e49]:
+        - listitem [ref=f129e50]:
+          - heading "Your delivery address" [level=3] [ref=f129e51]
+        - listitem [ref=f129e52]: .
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+      - list [ref=f129e54]:
+        - listitem [ref=f129e55]:
+          - heading "Your billing address" [level=3] [ref=f129e56]
+        - listitem [ref=f129e57]: .
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+        - listitem
+    - generic [ref=f129e58]:
+      - insertion [ref=f129e60]:
+        - iframe [ref=f129e62]:
+          - generic [ref=f132e1]:
+            - generic [ref=f132e4]:
+              - generic [ref=f132e9]:
+                - link [ref=f132e10] [cursor=pointer]:
+                  - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=9&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                - generic [ref=f132e13]:
+                  - generic [ref=f132e16]:
+                    - link "High-Performance RO Membranes" [ref=f132e20] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=0&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                      - text: High-Performance ROMembranes
+                    - link "Built for demanding operations." [ref=f132e24] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=7&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                  - generic [ref=f132e27]:
+                    - link:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=8&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                    - link "NanoH2O" [ref=f132e29] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=1&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                    - link "Learn more" [ref=f132e31] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=8&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+                    - link [ref=f132e32] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C0Y-Q2-gXa5GTA4qKk7QP2MHDkQ2oytbxiAHSr4--lxa1kB8QASD9tJ6VAWDl6uaDvA6gAbCE8KJEyAEJqQJshtJxSf8JPqgDAcgDywSqBIACT9BfRLZjSBTT1y7GTNlsuFSdUE64taTJ3_vyLzLrXiLRA6cf3BUbIraCebdgfmIzqak1aIpLx2dEzipNGHVlHuAfzG5S8FPmW0PPDgl9Iko5RxtbqHIwf_6RC3VADQH1oNUS1KeZJ2yOQQOm8wEe7mx630JRMK2bO_k2BYxCkZ6XBVWVFNu0zTH_x7xzJqA-VuYocdXVoTK3BlYcvxR5p1-cKhN5U9JH0BsPjtlqSaBpGeVX-d0zR4lWL45HukJQwgzURT-qpufb72iw4-pVT9rvF2VsLo9-mH_nshgH03N0OCpFf4ql54ocTcMQfFRnuwHjfkk4mIyTExDwy9a9Z8AEiPq4--YFiAX4qrXoWaAGLoAHsLzAgh-oB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwDSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WKDE4abZw5gDYAGxCYueqhGG_sZZgAoBmAsByAsBgAwBogwDkAEBqg0CSU7IDQHqDRMIz_LhptnDmAMVCsWEAB3Y4DDS8A0CiA4J2BMMiBQC0BUBmBYByhYCCgD4FgGAFwGyFwQYAVAGuhcCOAGyGAkSAqdRGC4iAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE&num=1&cid=CAQSnwIAogo4dTNOi6vSwEZtY-OCdfosG55XsTUirWdNg-gerx0gR9yBbB3TOWUCos22fgr_yIkfsPuYBWAassUmElaKI85Lb8OoR9ulh_Uh18gw8BFDF3gWHSIeMO_5FG_XZCK92rGEApmu85VpiM3vihoHn4ISCNAzGjsuOIY9HjzWeVOPSptpC6hGseGZhHrUq_8PECXbxRDmYal_pIfDTKmR_zDeUR_lpfiV8Ag1GfBPO2fhVGimM6QYjGe6oyIIaQdumX6pGXS26QXdSuWWUpb30MPuTXue9VCr7J5dNGcwFMyfVbSdelHcotX0-hvllPE3pS3q_zc_ngGaj4Ct6V4Ts8GnQ142YE9TUVrPm35ToMjMYeqWL74Xtv-y48RCYRgB&sig=AOD64_1g2CTU1Taa0hDWZ0AxAbJZkoytpQ&rf=1&nb=8&adurl=https://www.nanoh2owater.com/products/reverse-osmosis/%3Fgad_source%3D5%26gad_campaignid%3D24109733240%26gclid%3DEAIaIQobChMI0ezhptnDmAMVCsWEAB3Y4DDSEAEYASAAEgLsc_D_BwE
+              - generic [ref=f132e42] [cursor=pointer]
+              - button [ref=f132e47] [cursor=pointer]
+            - iframe
+      - heading "Review Your Order" [level=2] [ref=f129e63]
+    - table [ref=f129e65]:
+      - rowgroup [ref=f129e66]:
+        - row [ref=f129e67]:
+          - cell "Item" [ref=f129e68]
+          - cell "Description" [ref=f129e69]
+          - cell "Price" [ref=f129e70]
+          - cell "Quantity" [ref=f129e71]
+          - cell "Total" [ref=f129e72]
+          - cell [ref=f129e73]
+      - rowgroup [ref=f129e74]:
+        - row [ref=f129e75]:
+          - cell [ref=f129e76]
+          - cell [ref=f129e77]
+          - cell [ref=f129e78]:
+            - heading "Total Amount" [level=4] [ref=f129e79]
+          - cell [ref=f129e80]:
+            - paragraph [ref=f129e81]: Rs. 0
+    - generic [ref=f129e82]:
+      - generic [ref=f129e83]: If you would like to add a comment about your order, please write it in the field below.
+      - textbox [ref=f129e84]
+    - insertion [ref=f129e86]:
+      - generic [ref=f129e89]:
+        - heading "These are topics related to the article that might interest you" [level=2] [ref=f129e91]: Discover more
+        - link "API testing tools" [ref=f129e92] [cursor=pointer]
+        - link "API development services" [ref=f129e97] [cursor=pointer]
+        - link "Software testing courses" [ref=f129e102] [cursor=pointer]
+    - link "Place Order" [ref=f129e108] [cursor=pointer]:
+      - /url: /payment
+  - contentinfo [ref=f129e109]:
+    - generic [ref=f129e114]:
+      - heading "Subscription" [level=2] [ref=f129e115]
+      - generic [ref=f129e116]:
+        - textbox "Your email address" [ref=f129e117]
+        - button "" [ref=f129e118] [cursor=pointer]
+        - paragraph [ref=f129e120]:
+          - text: Get the most recent updates from our site and be updated your self...
+          - link "Recent updates subscription" [ref=f129e121] [cursor=pointer]
+    - generic [ref=f129e125]:
+      - generic:
+        - insertion:
+          - iframe [ref=f129e127]
+      - paragraph [ref=f129e130]:
+        - text: Copyright © 2021 All rights reserved
+        - link "Copyright registration service" [ref=f129e131] [cursor=pointer]
+  - text: 

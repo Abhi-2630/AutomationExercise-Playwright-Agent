@@ -1,0 +1,2 @@
+import { BasePage } from './BasePage.js';
+export class CheckoutPage extends BasePage { constructor(page) { super(page); this.placeOrder = page.getByRole('link', { name: 'Place Order' }); this.comment = page.locator('textarea[name="message"]'); this.addressHeading = page.getByRole('heading', { name: 'Address Details' }); this.reviewHeading = page.getByRole('heading', { name: 'Review Your Order' }); } async open() { await this.goto('/checkout'); } }

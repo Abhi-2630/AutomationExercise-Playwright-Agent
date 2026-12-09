@@ -1,0 +1,21 @@
+{
+  "name": "automationexercise-playwright-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:e2e": "playwright test",
+    "test:login": "playwright test tests/login",
+    "test:registration": "playwright test tests/registration",
+    "test:products": "playwright test tests/products",
+    "test:cart": "playwright test tests/cart",
+    "test:checkout": "playwright test tests/checkout",
+    "test:contact": "playwright test tests/contact"
+  },
+  "keywords": [],
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
