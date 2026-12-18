@@ -41,15 +41,35 @@ test.describe('Registration', () => {
     await expect(login.signupError).toBeVisible();
   });
 
-  test('AE-AUTH-03 - validate initial signup fields', async ({ page, login }) => {
-    await login.open();
+  //test('AE-AUTH-03 - validate initial signup fields', async ({ page, login }) => {
+   // await login.open();
 
-    await login.signupButton.click();
-    await expect(page).toHaveURL(/\/login$/);
+   // await login.signupButton.click();
+   // await expect(page).toHaveURL(/\/login$/);
 
-    await login.beginSignup('QA User', 'invalid-email');
-    await expect(page).toHaveURL(/\/login$/);
-  });
+    //await login.beginSignup('QA User', 'invalid-email');
+    //await expect(page).toHaveURL(/\/login$/);
+  //});//
+
+
+test('AE-AUTH-03 - validate initial signup fields', async ({ page, login }) => {
+  await login.open();
+
+  // Verify required signup fields
+  await expect(login.signupName).toHaveAttribute('required', '');
+  await expect(login.signupEmail).toHaveAttribute('required', '');
+
+  // Verify email field validation
+  await login.signupName.fill('QA User');
+  await login.signupEmail.fill('invalid-email');
+
+  const isEmailInvalid = await login.signupEmail.evaluate(
+    (input) => !input.checkValidity()
+  );
+
+  expect(isEmailInvalid).toBe(true);
+});
+
 
   test('AE-AUTH-04 - validate required account fields', async ({ page, login, registration }) => {
     const account = uniqueRegistration('required');

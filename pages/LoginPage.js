@@ -5,6 +5,7 @@ export class LoginPage extends BasePage {
   constructor(page) {
     super(page);
 
+    // Login locators
     this.loginForm = page.locator('.login-form');
     this.loginEmail = this.loginForm.getByPlaceholder('Email Address');
     this.loginPassword = this.loginForm.locator('input[name="password"]');
@@ -13,17 +14,23 @@ export class LoginPage extends BasePage {
       exact: true
     });
 
-    this.signupForm = page.locator('h2')
-      .filter({ hasText: 'New User Signup!' })
-      .locator('..');
+    // Signup locators
+    this.signupForm = page.locator('form').filter({
+      hasText: 'Signup'
+    });
 
-    this.signupName = this.signupForm.getByPlaceholder('Name');
+    this.signupName = page.getByRole('textbox', {
+      name: 'Name'
+    });
+
     this.signupEmail = this.signupForm.getByPlaceholder('Email Address');
+
     this.signupButton = this.signupForm.getByRole('button', {
       name: 'Signup',
       exact: true
     });
 
+    // Error messages
     this.loginError = page.getByText(
       'Your email or password is incorrect!',
       { exact: true }
