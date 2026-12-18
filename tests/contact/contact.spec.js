@@ -15,9 +15,13 @@ test.describe('Contact Us', () => {
     await contact.subject.fill('Automation feedback');
     await contact.message.fill('This is a test message submitted by Playwright.');
 
-    const upload = page.getByRole('button', { name: 'Choose File' });
     const filePath = path.resolve('test-data/accounts.js');
     await page.locator('input[type="file"]').setInputFiles(filePath);
+
+    page.once('dialog', async dialog => {
+      console.log('Confirmation dialog:', dialog.message());
+      await dialog.accept();
+    });
 
     await contact.submit.click();
     await expect(contact.success).toBeVisible();

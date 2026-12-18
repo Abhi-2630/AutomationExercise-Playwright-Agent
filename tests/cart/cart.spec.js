@@ -61,7 +61,7 @@ test.describe('Cart', () => {
     await cart.open();
     await expect(cart.rows).toHaveCount(0);
 
-    await page.goto('/checkout');
+    await page.goto('/checkout', { waitUntil: 'domcontentloaded' });
     await expect(page).not.toHaveURL(/\/payment$/);
   });
 

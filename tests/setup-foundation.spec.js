@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 test('foundation files are present', async ({ page }) => {
-  await page.goto('https://automationexercise.com/');
+  await page.goto('https://automationexercise.com/', { waitUntil: 'domcontentloaded' });
   await expect(page).toHaveTitle(/Automation Exercise/);
 
   for (const relativePath of [
